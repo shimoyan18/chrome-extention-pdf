@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Slide & E-book to PDF Saver",
+  "version": "1.1.0",
+  "description": "スライドショーや電子書籍のページを順次キャプチャし、PDFとして保存します",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "downloads",
+    "offscreen"
+  ],
+  "action": {
+    "default_title": "PDF Saverパネルを表示"
+  },
+  "background": {
+    "service_worker": "scripts/background.js"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

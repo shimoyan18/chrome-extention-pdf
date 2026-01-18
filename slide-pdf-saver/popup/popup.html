@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Slide & E-book to PDF Saver</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <!-- ヘッダー -->
+    <header class="header">
+      <h1 class="title">📄 PDF Saver</h1>
+      <p class="subtitle">スライド・電子書籍をPDFに変換</p>
+    </header>
+
+    <!-- ステータス表示エリア -->
+    <div class="status-area">
+      <div class="status-badge" id="statusBadge">
+        <span class="status-dot"></span>
+        <span class="status-text" id="statusText">待機中</span>
+      </div>
+      <div class="page-counter">
+        <span class="counter-label">キャプチャ済み</span>
+        <span class="counter-value" id="pageCount">0</span>
+        <span class="counter-unit">ページ</span>
+      </div>
+    </div>
+
+    <!-- 設定エリア -->
+    <div class="settings-area">
+      <label class="setting-item">
+        <span class="setting-label">待機時間 (秒)</span>
+        <input type="number" id="delayInput" class="setting-input" value="2" min="1" max="10" step="0.5">
+      </label>
+    </div>
+
+    <!-- コントロールボタン -->
+    <div class="button-group">
+      <button id="startBtn" class="btn btn-primary">
+        <span class="btn-icon">▶</span>
+        キャプチャ開始
+      </button>
+      <button id="stopBtn" class="btn btn-secondary" disabled>
+        <span class="btn-icon">⬇</span>
+        停止 & PDF生成
+      </button>
+    </div>
+
+    <!-- インフォメーション -->
+    <div class="info-area">
+      <p class="info-text">💡 ページめくりは右矢印キーで行われます</p>
+    </div>
+  </div>
+
+  <script src="../lib/jspdf.umd.min.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
